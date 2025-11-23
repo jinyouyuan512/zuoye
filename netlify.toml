@@ -1,8 +1,8 @@
 # Netlify配置文件
 
 [build]
-  # 指定构建命令
-  command = "npm run build"
+  # 指定构建命令，先安装依赖再构建
+  command = "npm install && npm run build"
   # 指定发布目录
   publish = "dist"
   # 指定Node.js版本
