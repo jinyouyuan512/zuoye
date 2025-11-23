@@ -1,0 +1,37 @@
+# Netlify配置文件
+
+[build]
+  # 指定构建命令
+  command = "npm run build"
+  # 指定发布目录（与vite.config.ts中的outDir保持一致）
+  publish = "dist"
+  # 指定Node.js版本
+  node_version = "18"
+
+# 重定向和重写规则
+[[redirects]]
+  # 处理SPA路由，将所有非静态文件请求重定向到index.html
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# 构建环境变量配置示例
+[build.environment]
+  # 注意：实际的敏感环境变量应在Netlify管理界面中设置
+  # 这里只保留非敏感的构建配置
+  NODE_ENV = "production"
+
+# 函数配置（如果使用Netlify Functions）
+# [functions]
+#   directory = "netlify/functions"
+#   node_bundler = "esbuild"
+
+# 分支部署配置
+# [context.production]
+#   # 生产环境特定配置
+
+# [context.deploy-preview]
+#   # 预览部署特定配置
+
+# [context.branch-deploy]
+#   # 分支部署特定配置
