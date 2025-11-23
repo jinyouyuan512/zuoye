@@ -20,6 +20,8 @@
   # 注意：实际的敏感环境变量应在Netlify管理界面中设置
   # 这里只保留非敏感的构建配置
   NODE_ENV = "production"
+  # 指定Node.js版本以避免兼容性问题
+  NODE_VERSION = "18"
 
 # 函数配置（如果使用Netlify Functions）
 # [functions]
