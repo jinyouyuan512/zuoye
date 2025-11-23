@@ -3,7 +3,7 @@
 [build]
   # 指定构建命令
   command = "npm run build"
-  # 指定发布目录（与vite.config.ts中的outDir保持一致）
+  # 指定发布目录
   publish = "dist"
   # 指定Node.js版本
   node_version = "18"
@@ -20,8 +20,6 @@
   # 注意：实际的敏感环境变量应在Netlify管理界面中设置
   # 这里只保留非敏感的构建配置
   NODE_ENV = "production"
-  # 指定Node.js版本以避免兼容性问题
-  NODE_VERSION = "18"
 
 # 函数配置（如果使用Netlify Functions）
 # [functions]
